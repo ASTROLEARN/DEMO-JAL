@@ -1,0 +1,27 @@
+/* Map dropdown z-index fix */
+.map-dropdown-container {
+  position: relative;
+  z-index: 1000;
+}
+
+.map-dropdown-content {
+  z-index: 9999 !important;
+}
+
+.leaflet-container {
+  z-index: 1;
+}
+
+/* Ensure dropdown appears above all map elements */
+.leaflet-control-container {
+  z-index: 999;
+}
+
+.leaflet-top-pane {
+  z-index: 998;
+}
+
+/* Additional fix for dropdown positioning */
+[data-radix-select-content] {
+  z-index: 9999 !important;
+}
